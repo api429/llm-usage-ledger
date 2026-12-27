@@ -1,0 +1,3 @@
+{"id":"a","model":"demo-chat","usage":{"prompt_tokens":1000,"prompt_tokens_details":{"cached_tokens":400},"completion_tokens":100,"total_tokens":1100}}
+{"id":"a","model":"demo-chat","usage":{"prompt_tokens":1000,"prompt_tokens_details":{"cached_tokens":400},"completion_tokens":100}}
+{"id":"b","model":"demo-mini","usage":{"prompt_tokens":2000,"completion_tokens":500}}

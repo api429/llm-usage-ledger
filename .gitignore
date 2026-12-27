@@ -1,0 +1,12 @@
+.env*
+*.jsonl
+*.json
+*.ndjson
+!examples/usage.jsonl
+!examples/partial.jsonl
+!examples/prices.json
+__pycache__/
+.venv/
+local/
+*.log
+.DS_Store
